@@ -1,0 +1,114 @@
+2025-10-30 15:11:26,575 - INFO - 
+
+
+
+BUYING
+Stratergy: MRS
+Stock name: SBIN.NS
+Stock buying rate: 842.8499755859375
+Number of stocks: 237.0
+
+2025-10-30 15:11:26,632 - INFO - 
+Stratergy: MRS
+Time: 2024-12-13 10:15:00
+Signal: Buy
+data: {'MRS': {'num_stocks': np.float64(237.0), 'initial_amount': 200000, 'returns_list': [], 'recent_buy_price': np.float64(842.8499755859375), 'metrics': {'Total Trades': 0, 'Average Return per Trade (%)': 0, 'Win Rate (%)': 0, 'Total Strategy Return (%)': 0, 'Sharpe Ratio': 0, 'Max Drawdown (%)': 0}}, 'SHAKTI': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [], 'recent_buy_price': 0, 'metrics': {'Total Trades': 0, 'Average Return per Trade (%)': 0, 'Win Rate (%)': 0, 'Total Strategy Return (%)': 0, 'Sharpe Ratio': 0, 'Max Drawdown (%)': 0}}}
+
+
+
+
+2025-10-30 15:17:50,254 - INFO - 
+
+
+
+SELLING
+Stratergy: MRS
+Stock name: SBIN.NS
+Stock selling rate: 781.4000244140625
+Number of stocks: 0
+
+2025-10-30 15:17:50,309 - INFO - 
+Stratergy: MRS
+Time: 2025-01-20 12:15:00
+Signal: Sell
+data: {'MRS': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [np.float64(-0.07290734169999336)], 'recent_buy_price': 842.8499755859375, 'metrics': {'Total Trades': 1, 'Average Return per Trade (%)': np.float64(-7.29), 'Win Rate (%)': np.float64(0.0), 'Total Strategy Return (%)': np.float64(-7.29), 'Sharpe Ratio': np.float64(-inf), 'Max Drawdown (%)': np.float64(0.0)}}, 'SHAKTI': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [], 'recent_buy_price': 0, 'metrics': {'Total Trades': 0, 'Average Return per Trade (%)': 0, 'Win Rate (%)': 0, 'Total Strategy Return (%)': 0, 'Sharpe Ratio': 0, 'Max Drawdown (%)': 0}}}
+
+
+
+
+2025-10-30 15:20:41,520 - INFO - 
+
+
+
+BUYING
+Stratergy: MRS
+Stock name: SBIN.NS
+Stock buying rate: 741.25
+Number of stocks: 269.0
+
+2025-10-30 15:20:41,578 - INFO - 
+Stratergy: MRS
+Time: 2025-02-07 10:15:00
+Signal: Buy
+data: {'MRS': {'num_stocks': np.float64(269.0), 'initial_amount': 200000, 'returns_list': [-0.07290734169999336], 'recent_buy_price': np.float64(741.25), 'metrics': {'Total Trades': 1, 'Average Return per Trade (%)': np.float64(-7.29), 'Win Rate (%)': np.float64(0.0), 'Total Strategy Return (%)': np.float64(-7.29), 'Sharpe Ratio': np.float64(-inf), 'Max Drawdown (%)': np.float64(0.0)}}, 'SHAKTI': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [], 'recent_buy_price': 0, 'metrics': {'Total Trades': 0, 'Average Return per Trade (%)': 0, 'Win Rate (%)': 0, 'Total Strategy Return (%)': 0, 'Sharpe Ratio': 0, 'Max Drawdown (%)': 0}}}
+
+
+
+
+2025-10-30 15:27:31,126 - INFO - 
+
+
+
+SELLING
+Stratergy: MRS
+Stock name: SBIN.NS
+Stock selling rate: 742.7999877929688
+Number of stocks: 0
+
+2025-10-30 15:27:31,189 - INFO - 
+Stratergy: MRS
+Time: 2025-03-19 10:15:00
+Signal: Sell
+data: {'MRS': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [-0.07290734169999336, np.float64(0.0020910459264333893)], 'recent_buy_price': 741.25, 'metrics': {'Total Trades': 2, 'Average Return per Trade (%)': np.float64(-3.54), 'Win Rate (%)': np.float64(50.0), 'Total Strategy Return (%)': np.float64(-7.08), 'Sharpe Ratio': np.float64(-14.99), 'Max Drawdown (%)': np.float64(0.0)}}, 'SHAKTI': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [], 'recent_buy_price': 0, 'metrics': {'Total Trades': 0, 'Average Return per Trade (%)': 0, 'Win Rate (%)': 0, 'Total Strategy Return (%)': 0, 'Sharpe Ratio': 0, 'Max Drawdown (%)': 0}}}
+
+
+
+
+2025-10-30 15:30:52,373 - INFO - 
+
+
+
+BUYING
+Stratergy: MRS
+Stock name: SBIN.NS
+Stock buying rate: 738.7000122070312
+Number of stocks: 270.0
+
+2025-10-30 15:30:52,466 - INFO - 
+Stratergy: MRS
+Time: 2025-04-07 10:15:00
+Signal: Buy
+data: {'MRS': {'num_stocks': np.float64(270.0), 'initial_amount': 200000, 'returns_list': [-0.07290734169999336, 0.0020910459264333893], 'recent_buy_price': np.float64(738.7000122070312), 'metrics': {'Total Trades': 2, 'Average Return per Trade (%)': np.float64(-3.54), 'Win Rate (%)': np.float64(50.0), 'Total Strategy Return (%)': np.float64(-7.08), 'Sharpe Ratio': np.float64(-14.99), 'Max Drawdown (%)': np.float64(0.0)}}, 'SHAKTI': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [], 'recent_buy_price': 0, 'metrics': {'Total Trades': 0, 'Average Return per Trade (%)': 0, 'Win Rate (%)': 0, 'Total Strategy Return (%)': 0, 'Sharpe Ratio': 0, 'Max Drawdown (%)': 0}}}
+
+
+
+
+2025-10-30 15:32:43,782 - INFO - 
+
+
+
+SELLING
+Stratergy: MRS
+Stock name: SBIN.NS
+Stock selling rate: 795.75
+Number of stocks: 0
+
+2025-10-30 15:32:43,870 - INFO - 
+Stratergy: MRS
+Time: 2025-04-17 13:15:00
+Signal: Sell
+data: {'MRS': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [-0.07290734169999336, 0.0020910459264333893, np.float64(0.07723025159092549)], 'recent_buy_price': 738.7000122070312, 'metrics': {'Total Trades': 3, 'Average Return per Trade (%)': np.float64(0.21), 'Win Rate (%)': np.float64(66.67), 'Total Strategy Return (%)': np.float64(0.64), 'Sharpe Ratio': np.float64(0.55), 'Max Drawdown (%)': np.float64(0.0)}}, 'SHAKTI': {'num_stocks': 0, 'initial_amount': 200000, 'returns_list': [], 'recent_buy_price': 0, 'metrics': {'Total Trades': 0, 'Average Return per Trade (%)': 0, 'Win Rate (%)': 0, 'Total Strategy Return (%)': 0, 'Sharpe Ratio': 0, 'Max Drawdown (%)': 0}}}
+
+
+
+

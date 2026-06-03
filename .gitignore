@@ -1,0 +1,23 @@
+# Virtual environment
+algo_good/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.pem
+
+# Excel files (all folders)
+*.xlsx
+
+# PNG images (all folders)
+*.png
+
+# History / backup directories
+.history/
+
+# Optional: ignore system files
+.DS_Store
+Thumbs.db
